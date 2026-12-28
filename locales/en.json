@@ -1,55 +1,34 @@
 {
   "meta": {
     "title": "ConnectRX: Medicine labels in your language",
-    "description": "Support ConnectRX. It would require NJ pharmacies to give labels, warnings, and advice in your language."
+    "description": "Support ConnectRX. It would require large NJ pharmacy chains to offer free translated labels, warnings, and interpretation."
   },
   "nav": {
     "skip": "Skip to content",
-    "brandTag": "Medicine labels in your language",
     "links": {
       "pillars": "The bill",
       "laws": "Other states",
       "action": "Take action",
-      "journey": "Campaign",
+      "journey": "Bill status",
       "preview": "Label preview",
       "faq": "FAQ"
     },
-    "language": "Language",
-    "yourLanguage": "Your language",
     "chooseLanguage": "Choose a language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "cta": "Sign the petition"
   },
   "hero": {
-    "eyebrow": "Proposed New Jersey bill",
+    "status": "Bill now being drafted in Trenton",
     "titleLead": "Medicine labels",
     "titleHighlight": "you can read.",
-    "subtitle": "ConnectRX would require NJ pharmacies to give you labels, warnings, and advice in your language. Fewer mistakes. Safer care.",
-    "ctaPetition": "Sign the petition",
-    "ctaLegislator": "Email your legislators",
-    "badges": [
-      {
-        "strong": "7",
-        "text": "languages at launch"
-      },
-      {
-        "strong": "2 states",
-        "text": "already have similar laws"
-      },
-      {
-        "strong": "1 minute",
-        "text": "to email your legislators"
-      }
-    ],
-    "cardTitle": "Your label, your language",
-    "readIn": "Read in English",
-    "chooseLanguage": "Choose your language"
+    "subtitle": "ConnectRX is a proposed New Jersey bill. It would require pharmacy chains with 8 or more locations in the state to offer free translated labels, warnings, and interpretation.",
+    "fact": "Nearly 1.2 million New Jersey residents have limited English. Five other states have adopted similar rules.",
+    "cardTitle": "Your label, your language"
   },
   "action": {
-    "eyebrow": "Take action",
-    "title": "Email your legislators in one minute",
-    "subtitle": "Sign the petition, find your district, and send a ready-made letter.",
+    "title": "Write to your legislators",
+    "subtitle": "Sign the petition, then send a letter to the state senator and two Assembly members for your district. You can edit it first.",
     "steps": [
       "Your info",
       "Your district",
@@ -74,7 +53,7 @@
     "finding": "Finding your district…",
     "back": "Back",
     "matched": "ZIP {zip} is in District {district}.",
-    "signed": "Thanks for signing! Now let's find your district.",
+    "signed": "Thanks for signing. Next, find your district.",
     "pickTown": "ZIP {zip} covers more than one town. Which town do you live in?",
     "noZip": "We couldn't find ZIP {zip}. Search for your town below.",
     "townDistrict": "{town} is in District {district}.",
@@ -105,67 +84,45 @@
     "send": "Send letter",
     "sending": "Opening email…",
     "copy": "Copy letter",
-    "copied": "Copied!",
+    "copied": "Copied",
     "sendNote": "This opens your email app with the letter ready. We only use your info for this campaign.",
     "successTitle": "Thank you, {name}!",
     "successBody": "Your letter is open in your email app. Press send, then share ConnectRX with friends.",
     "startOver": "Write another letter",
     "letter": {
-      "subject": "A respectful request to support the ConnectRX bill",
+      "subject": "Request to support the ConnectRX bill",
       "greeting": "Dear {senator}, {asm1}, and {asm2},",
       "greetingDistrict": "Dear Senator and Assembly members of District {district},",
-      "body": "I hope this message finds you well. My name is {name}, and I live in Legislative District {district}. Thank you for all you do for our community.\n\nI am writing to respectfully ask for your support of ConnectRX, a proposed bill that would require New Jersey pharmacies to provide prescription labels, warning stickers, and pharmacist counseling in each patient's preferred language.\n\nMany of our neighbors have limited English. When someone cannot read the label on their own medicine, they risk taking the wrong dose. New York and California already protect these patients, and I believe New Jersey can do the same.\n\nI would be grateful if you would consider sponsoring or supporting this bill, and I would welcome hearing your thoughts on it.\n\nThank you very much for your time and consideration.",
+      "body": "My name is {name}, and I live in Legislative District {district}.\n\nI am writing to ask you to support ConnectRX, a bill now being drafted at the Office of Legislative Services. It would require pharmacy chains with eight or more locations in New Jersey to offer free translated medication labels, warnings, and interpretation in languages spoken by at least 1% of residents. Independent pharmacies would not be affected.\n\nResearch shows that nearly half of primary care patients misunderstand at least one instruction on common prescription labels, and a language barrier makes this harder. Nearly 1.2 million New Jersey residents have limited English proficiency. New York, California, Oregon, and Nevada already have similar laws, and Washington's rules take effect in January 2027. New Jersey's 2023 Language Access Law does not cover private pharmacies.\n\nI would be grateful if you would consider sponsoring or co-sponsoring this bill, and I would welcome hearing your thoughts on it.\n\nThank you very much for your time and consideration.",
       "closing": "Respectfully,",
       "signature": "{name}\n{zip}, New Jersey\n{email}"
     }
   },
   "pillars": {
-    "eyebrow": "The bill",
-    "title": "What ConnectRX does",
-    "subtitle": "Built on proven laws in New York and California.",
+    "title": "What the bill would require",
+    "subtitle": "It is modeled on New York's SafeRx law. Details may change while the bill is being drafted.",
     "items": [
       {
         "title": "Translated labels",
-        "body": "Directions and warnings in your language, with English alongside.",
-        "points": [
-          "Translated directions",
-          "Translated warning stickers",
-          "English kept for caregivers"
-        ]
+        "body": "Directions and warnings in the patient's language, at no cost to the patient."
       },
       {
-        "title": "Trusted translations",
-        "body": "One state-approved set of translations that every pharmacy uses.",
-        "points": [
-          "Checked by medical translators",
-          "Free for pharmacies",
-          "Updated regularly"
-        ]
+        "title": "An interpreter",
+        "body": "Patients could ask the pharmacist about doses and warnings through an interpreter, also for free."
       },
       {
-        "title": "State oversight",
-        "body": "The NJ Board of Pharmacy enforces the rules.",
-        "points": [
-          "Clear standards",
-          "A way to report problems",
-          "Public progress reports"
-        ]
+        "title": "Languages",
+        "body": "Any language spoken by at least 1% of New Jersey residents, a threshold borrowed from New York. Signs in the pharmacy would tell patients about their rights. New Jersey's 2023 Language Access Law does not cover private pharmacies."
       },
       {
-        "title": "Saved language choice",
-        "body": "Pharmacies save your language once and use it every time.",
-        "points": [
-          "Labels, texts, and advice match",
-          "Works with any alphabet",
-          "Interpreters for counseling"
-        ]
+        "title": "Pharmacies",
+        "body": "Chains with 8 or more New Jersey locations, the same cutoff New York uses. Independent pharmacies would not be affected. The NJ Board of Pharmacy would enforce the law."
       }
     ]
   },
   "laws": {
-    "eyebrow": "Proven elsewhere",
-    "title": "Laws that already work",
-    "subtitle": "New York and California already protect patients. ConnectRX builds on both.",
+    "title": "What other states require",
+    "subtitle": "Five states have adopted rules like these. Four are in effect, and Washington's start on January 22, 2027.",
     "rows": {
       "passed": "Passed",
       "who": "Who it covers",
@@ -190,29 +147,55 @@
       "languages": "State translations in Chinese, Farsi, Korean, Russian, Spanish, and Vietnamese",
       "extra": "English stays on the label. Pharmacies may add other languages."
     },
-    "source": "Read the law",
-    "takeaway": "ConnectRX brings both ideas to New Jersey: translated labels and warnings, plus counseling in your language."
+    "or": {
+      "name": "Oregon",
+      "law": "SB 698",
+      "passed": "2019 (in effect 2021)",
+      "who": "All pharmacies, except for drugs given by a healthcare worker",
+      "what": "Labels in both English and the patient's language, on request",
+      "languages": "14 languages, including Spanish, Chinese, Arabic, Korean, Russian, and Vietnamese",
+      "extra": "Pharmacies must post a sign telling patients about this right."
+    },
+    "nv": {
+      "name": "Nevada",
+      "law": "AB 177",
+      "passed": "2021 (in effect July 2022)",
+      "who": "All pharmacies except institutional ones",
+      "what": "Prescription information in English and another language, on request",
+      "languages": "Set by the state Board of Pharmacy, based on population trends",
+      "extra": "Pharmacies must post a sign about this right and list the languages they offer."
+    },
+    "wa": {
+      "name": "Washington",
+      "law": "Accessible Label Rules",
+      "passed": "2025 (in effect January 22, 2027)",
+      "who": "All pharmacies, plus clinics and practitioners that dispense medicine",
+      "what": "Free translated directions on the container and oral interpretation, on request",
+      "languages": "The patient's own language",
+      "extra": "Pharmacies must post a sign telling patients about this right."
+    },
+    "source": "Read the law"
   },
   "journey": {
-    "eyebrow": "The campaign",
-    "title": "How we win",
-    "subtitle": "Your voice goes from this page to the State House in Trenton.",
+    "title": "Where the bill stands",
+    "subtitle": "ConnectRX is not law yet. It still has to go through the Legislature.",
+    "now": "We are here",
     "steps": [
       {
-        "title": "Pledge",
-        "body": "Sign the petition and share your district."
+        "title": "Drafting",
+        "body": "The New Jersey Office of Legislative Services (OLS), the nonpartisan office that writes bills for lawmakers, is working on a draft."
       },
       {
-        "title": "Mobilize",
-        "body": "Bring friends, classmates, and community groups."
+        "title": "Introduction",
+        "body": "A legislator introduces the bill, and it gets a number."
       },
       {
-        "title": "Lobby",
-        "body": "Letters, calls, and visits win sponsors from both parties."
+        "title": "Hearings and votes",
+        "body": "Committees review the bill. Then the Senate and the General Assembly each have to pass it."
       },
       {
-        "title": "Win",
-        "body": "Hearings, votes, and the governor's signature."
+        "title": "Governor",
+        "body": "The governor signs or vetoes the bill."
       }
     ]
   },
@@ -223,12 +206,12 @@
     "disclaimer": "Example only. Not medical advice. Real labels need professional medical translation."
   },
   "label": {
+    "dateLabel": "Date",
     "patientLabel": "Patient",
     "rxLabel": "Rx",
     "drug": "Amoxicillin 500 mg capsules",
     "qtyLabel": "Qty",
     "refillsLabel": "Refills",
-    "directionsLabel": "Directions",
     "directions": "Take 1 capsule by mouth 3 times a day for 10 days.",
     "warnings": [
       "Finish all of this medicine, even if you feel better.",
@@ -238,43 +221,45 @@
     "counseling": "Free advice in your language. Ask your pharmacist."
   },
   "faq": {
-    "eyebrow": "FAQ",
     "title": "Common questions",
     "items": [
       {
         "q": "What is ConnectRX?",
-        "a": "A proposed New Jersey bill. Pharmacies would give labels, warnings, and advice in your language. It is not law yet."
+        "a": "It is a proposed New Jersey bill. Pharmacy chains with 8 or more locations in the state would have to offer free translated labels, warnings, and interpretation. It is not law yet."
+      },
+      {
+        "q": "Where is the bill now?",
+        "a": "It is being drafted at the Office of Legislative Services (OLS). It has not been introduced yet, so it has no bill number. Details may change in the final text."
       },
       {
         "q": "Who does it help?",
-        "a": "Anyone who struggles with English, plus their families and caregivers. Many are seniors and immigrants."
+        "a": "The nearly 1.2 million New Jersey residents with limited English, plus their families and caregivers. Even among primary care patients overall, nearly half misunderstand at least one instruction on common prescription labels."
       },
       {
-        "q": "What do New York and California do?",
-        "a": "New York requires large chain pharmacies to offer free translated labels and interpreters. California requires translated directions on request, and the state provides approved translations. ConnectRX builds on both."
+        "q": "What do other states do?",
+        "a": "New York requires large chain pharmacies to offer free translated labels and interpreters. California requires translated directions on request, and the state provides approved translations. Oregon requires labels in both languages, on request, in 14 languages. Nevada requires translated information on request. Washington adopted rules in 2025 that take effect in January 2027."
       },
       {
-        "q": "Why these seven languages?",
-        "a": "They are widely spoken in New Jersey. The Board of Pharmacy can add more later."
+        "q": "Which languages would be covered?",
+        "a": "Languages spoken by at least 1% of New Jersey residents. By recent Census data, those are Spanish, Chinese, Portuguese, and Hindi, which is why this site offers them. The official list would depend on the final bill."
       },
       {
         "q": "How do translations stay accurate?",
-        "a": "Medical translators write and check one shared set. Pharmacies don't translate on their own."
+        "a": "We are asking for the NJ Board of Pharmacy to publish standard translations that pharmacies can use, as California does."
       },
       {
         "q": "What does it cost pharmacies?",
-        "a": "Costs should be low. Pharmacies use free state translations and their current software. The bill would set the timeline."
+        "a": "Independent pharmacies would not be affected. For large chains, costs should be low because their software can already print labels in many languages."
       },
       {
         "q": "How else can I help?",
-        "a": "Sign the petition, send a letter, share this page, and invite your group to join."
+        "a": "After you sign and send your letter, share this page with friends, classmates, and community groups. Calls and visits to your legislators help too."
       }
     ]
   },
   "footer": {
-    "tagline": "A grassroots campaign for medicine labels in every language.",
+    "tagline": "A grassroots campaign for medicine labels people can read.",
     "contact": "Contact us",
-    "follow": "Follow",
     "translationNote": "Translations should be checked by qualified translators.",
     "legal": "ConnectRX is an independent grassroots campaign for a proposed New Jersey bill that is not law yet. This site is not medical or legal advice."
   }

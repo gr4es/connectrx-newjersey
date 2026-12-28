@@ -1,21 +1,15 @@
 interface Props {
   id: string;
-  eyebrow: string;
   title: string;
   subtitle?: string;
-  align?: "left" | "center";
-  invert?: boolean;
 }
 
-export default function SectionHeading({ id, eyebrow, title, subtitle, align = "left", invert = false }: Props) {
-  const center = align === "center";
+/** Sits in the left column of a .split section. */
+export default function SectionHeading({ id, title, subtitle }: Props) {
   return (
-    <div className={center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
-      <p className={invert ? "eyebrow text-sage-100" : "eyebrow"}>{eyebrow}</p>
-      <h2 id={id} className={`h2 ${invert ? "text-white" : ""}`}>{title}</h2>
-      {subtitle && (
-        <p className={`lede ${center ? "mx-auto" : ""} ${invert ? "text-sage-100" : ""}`}>{subtitle}</p>
-      )}
+    <div className="max-w-xl">
+      <h2 id={id} className="h2">{title}</h2>
+      {subtitle && <p className="mt-3 text-slate">{subtitle}</p>}
     </div>
   );
 }

@@ -62,7 +62,7 @@ export function LocaleProvider({
 }) {
   const [locale, setLocaleState] = useState<Locale>(initialLocale);
 
-  // Support shareable links such as /?lang=ko (client-only, after hydration).
+  // Support shareable links such as /?lang=es (client-only, after hydration).
   useEffect(() => {
     const param = new URLSearchParams(window.location.search).get("lang");
     if (isLocale(param)) setLocaleState(param);

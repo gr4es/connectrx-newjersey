@@ -1,15 +1,19 @@
 import en from "@/locales/en.json";
 import es from "@/locales/es.json";
 import zh from "@/locales/zh.json";
-import ru from "@/locales/ru.json";
 import pt from "@/locales/pt.json";
-import ko from "@/locales/ko.json";
 import hi from "@/locales/hi.json";
 
 /** The English dictionary is the source of truth for the shape of every locale. */
 export type Dictionary = typeof en;
 
-export const LOCALES = ["en", "es", "zh", "ru", "pt", "ko", "hi"] as const;
+/**
+ * English plus every language spoken by at least 1% of New Jersey residents, the
+ * same threshold the bill uses. Source: Census ACS 2020-2024, table B16001:
+ * Spanish 16.2%, Chinese 1.39%, Portuguese 1.08%, Hindi 1.01%.
+ * Just under: Gujarati 0.90%, Arabic 0.89%, Tagalog 0.85%, Korean 0.85%. Recheck yearly.
+ */
+export const LOCALES = ["en", "es", "zh", "pt", "hi"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
 export const LOCALE_COOKIE = "saferx-locale";
@@ -30,9 +34,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   en: { code: "en", htmlLang: "en", nativeName: "English", englishName: "English", short: "EN" },
   es: { code: "es", htmlLang: "es", nativeName: "Español", englishName: "Spanish", short: "ES" },
   zh: { code: "zh", htmlLang: "zh-Hans", nativeName: "中文", englishName: "Simplified Chinese", short: "中文" },
-  ru: { code: "ru", htmlLang: "ru", nativeName: "Русский", englishName: "Russian", short: "RU" },
   pt: { code: "pt", htmlLang: "pt-BR", nativeName: "Português", englishName: "Portuguese", short: "PT" },
-  ko: { code: "ko", htmlLang: "ko", nativeName: "한국어", englishName: "Korean", short: "한국어" },
   hi: { code: "hi", htmlLang: "hi", nativeName: "हिन्दी", englishName: "Hindi", short: "हिन्दी" },
 };
 
@@ -42,9 +44,7 @@ export const DICTIONARIES: Record<Locale, Dictionary> = {
   en,
   es: es as Dictionary,
   zh: zh as Dictionary,
-  ru: ru as Dictionary,
   pt: pt as Dictionary,
-  ko: ko as Dictionary,
   hi: hi as Dictionary,
 };
 

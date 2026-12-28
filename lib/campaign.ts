@@ -16,7 +16,7 @@ export const CAMPAIGN = {
     signatures: 1250,
     letters: 480,
   },
-  languagesSupported: 7,
+  languagesSupported: 5,
   /** Number of coalition partners; keep in sync with real, confirmed partners. */
   coalitionPartners: 12,
 

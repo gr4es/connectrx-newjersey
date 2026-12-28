@@ -2,7 +2,7 @@
 
 import { useI18n } from "@/lib/i18n";
 import SectionHeading from "@/components/SectionHeading";
-import { CheckIcon, ExternalIcon } from "@/components/icons";
+import { ExternalIcon } from "@/components/icons";
 
 /**
  * Official citations and sources stay in English (they are legal identifiers).
@@ -10,6 +10,9 @@ import { CheckIcon, ExternalIcon } from "@/components/icons";
  *  - NY Education Law § 6829 (nysenate.gov)
  *  - CA Bus. & Prof. Code § 4076.6, added by AB 1073 (Stats. 2015, ch. 784);
  *    board translation languages from pharmacy.ca.gov/publications/translations.shtml
+ *  - ORS 689.564 (SB 698, 2019), operative Jan 1, 2021; languages in OAR 855-041-1132 (checked Dec 2026)
+ *  - NRS 639.28013 (AB 177, 2021), effective July 1, 2022 (checked Dec 2026)
+ *  - WAC 246-945-026 to -029 (WSR 25-04-003), adopted Jan 22, 2025, effective Jan 22, 2027 (checked Dec 2026)
  */
 const STATES = [
   {
@@ -22,67 +25,74 @@ const STATES = [
     citation: "Cal. Bus. & Prof. Code § 4076.6",
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4076.6",
   },
+  {
+    key: "or",
+    citation: "Or. Rev. Stat. § 689.564",
+    url: "https://www.oregonlegislature.gov/bills_laws/ors/ors689.html",
+  },
+  {
+    key: "nv",
+    citation: "Nev. Rev. Stat. § 639.28013",
+    url: "https://www.leg.state.nv.us/NRS/NRS-639.html#NRS639Sec28013",
+  },
+  {
+    key: "wa",
+    citation: "Wash. Admin. Code § 246-945-029",
+    url: "https://app.leg.wa.gov/WAC/default.aspx?cite=246-945-029",
+  },
 ] as const;
 
-const ROWS = ["passed", "who", "what", "languages"] as const;
+const COLUMNS = ["who", "what", "languages"] as const;
+const GRID = "lg:grid lg:grid-cols-[15rem_1fr_1.35fr_1.35fr] lg:gap-x-8";
 
 export default function StateLaws() {
   const { t, dict } = useI18n();
 
   return (
-    <section id="laws" aria-labelledby="laws-title" className="section bg-sage-50">
+    <section id="laws" aria-labelledby="laws-title" className="section">
       <div className="container-page">
-        <SectionHeading
-          id="laws-title"
-          eyebrow={t("laws.eyebrow")}
-          title={t("laws.title")}
-          subtitle={t("laws.subtitle")}
-        />
+        <SectionHeading id="laws-title" title={t("laws.title")} subtitle={t("laws.subtitle")} />
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-2">
+        {/* One row per state. Phones repeat the column names inside each state instead. */}
+        <div className="mt-8">
+          <div aria-hidden="true" className={`hidden border-b border-brand pb-2 text-sm text-slate ${GRID}`}>
+            <span />
+            {COLUMNS.map((col) => (
+              <span key={col}>{t(`laws.rows.${col}`)}</span>
+            ))}
+          </div>
           {STATES.map(({ key, citation, url }) => {
             const law = dict.laws[key];
             return (
-              <article key={key} aria-labelledby={`law-${key}`} className="card flex flex-col p-7 sm:p-8">
-                <header className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-                  <h3 id={`law-${key}`} className="text-2xl font-semibold text-ink sm:text-3xl">
-                    {law.name}
-                  </h3>
-                  <span className="rounded-full bg-sage px-3 py-1 text-sm font-semibold text-ink">{law.law}</span>
+              <article key={key} aria-labelledby={`law-${key}`} className={`border-b border-line py-6 leading-snug last:border-b-0 ${GRID}`}>
+                <header>
+                  <h3 id={`law-${key}`} className="h3 text-brand">{law.name}</h3>
+                  <p className="mt-0.5">{law.law}</p>
+                  <p className="text-[0.9375rem] text-slate">
+                    <span className="sr-only">{t("laws.rows.passed")}: </span>
+                    {law.passed}
+                  </p>
+                  <a href={url} target="_blank" rel="noopener noreferrer" lang="en" className="text-link inline-flex min-h-[40px] items-center gap-1.5 text-[0.9375rem]">
+                    <span className="sr-only">{t("laws.source")}: </span>
+                    {citation}
+                    <ExternalIcon className="h-3.5 w-3.5 shrink-0" />
+                  </a>
                 </header>
-                <p lang="en" className="mt-1 text-sm text-slate">{citation}</p>
-
-                <dl className="mt-6 divide-y divide-sage-200 border-y border-sage-200">
-                  {ROWS.map((row) => (
-                    <div key={row} className="grid gap-1 py-3.5 sm:grid-cols-[10rem_1fr] sm:gap-4">
-                      <dt className="text-sm font-medium text-slate">{t(`laws.rows.${row}`)}</dt>
-                      <dd className="text-ink">{law[row]}</dd>
+                <dl className="mt-2 space-y-3 lg:contents lg:space-y-0">
+                  {COLUMNS.map((col) => (
+                    <div key={col}>
+                      <dt className="text-sm text-slate lg:sr-only">{t(`laws.rows.${col}`)}</dt>
+                      <dd>
+                        {law[col]}
+                        {col === "what" && <p className="mt-1.5 text-slate">{law.extra}</p>}
+                      </dd>
                     </div>
                   ))}
                 </dl>
-
-                <p className="mt-5 flex gap-2 text-slate">
-                  <CheckIcon className="mt-1 h-4 w-4 shrink-0 text-teal" />
-                  {law.extra}
-                </p>
-
-                <a
-                  href={url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-semibold text-teal underline underline-offset-4 hover:text-teal-800"
-                >
-                  {t("laws.source")}
-                  <ExternalIcon className="h-4 w-4" />
-                </a>
               </article>
             );
           })}
         </div>
-
-        <p className="mt-8 rounded-card bg-teal px-7 py-6 text-lg font-medium text-white sm:text-xl">
-          {t("laws.takeaway")}
-        </p>
       </div>
     </section>
   );

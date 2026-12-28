@@ -78,11 +78,11 @@ export const PlusIcon = (p: IconProps) => (
 );
 export const PillMark = ({ className, ...p }: IconProps) => (
   <svg viewBox="0 0 32 32" className={className} aria-hidden="true" focusable="false" {...p}>
-    <rect width="32" height="32" rx="10" fill="#1B5E55" />
+    <rect width="32" height="32" rx="7" fill="#2B62A8" />
     {/* Capsule: two equal halves meeting exactly at the tile's center, then rotated as one */}
     <g transform="rotate(-45 16 16)">
-      <path d="M16 11.5H11.5a4.5 4.5 0 0 0 0 9H16Z" fill="#D95338" />
-      <path d="M16 11.5h4.5a4.5 4.5 0 0 1 0 9H16Z" fill="#F8FAF9" />
+      <path d="M16 11.5H11.5a4.5 4.5 0 0 0 0 9H16Z" fill="#D9C08C" />
+      <path d="M16 11.5h4.5a4.5 4.5 0 0 1 0 9H16Z" fill="#FFFFFF" />
     </g>
   </svg>
 );

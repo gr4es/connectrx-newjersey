@@ -64,8 +64,8 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
             {match.towns.map((tw) => (
               <label
                 key={tw.id}
-                className={`flex cursor-pointer items-center gap-3 rounded-2xl border px-4 py-3 transition-colors ${
-                  town?.id === tw.id ? "border-teal bg-teal-50" : "border-sage-200 hover:border-teal"
+                className={`flex cursor-pointer items-center gap-3 rounded-lg border px-4 py-3 transition-colors ${
+                  town?.id === tw.id ? "border-brand bg-brand-50" : "border-line hover:border-brand"
                 }`}
               >
                 <input
@@ -73,11 +73,11 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
                   name={`${uid}-town`}
                   checked={town?.id === tw.id}
                   onChange={() => chooseTown(tw)}
-                  className="h-4 w-4 shrink-0 accent-teal"
+                  className="h-4 w-4 shrink-0 accent-brand"
                 />
                 <span lang="en" className="min-w-0">
                   <span className="block font-semibold text-ink">{tw.name}</span>
-                  <span className="block text-xs text-slate">{county(tw)}</span>
+                  <span className="block text-sm text-slate">{county(tw)}</span>
                 </span>
               </label>
             ))}
@@ -92,7 +92,7 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
         <Result>{t("action.townDistrict", { town: town.name, district: town.districts[0] })}</Result>
       )}
       {town && town.districts.length > 1 && (
-        <div className="rounded-2xl bg-sage-50 p-4">
+        <div className="rounded-lg bg-brand-50 p-4">
           <p className="font-semibold text-ink">{t("action.splitTown", { town: town.name })}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             {town.districts.map((d) => (
@@ -101,8 +101,8 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
                 type="button"
                 aria-pressed={district === d}
                 onClick={() => onDistrict(d)}
-                className={`min-h-[44px] rounded-full border px-5 font-semibold transition-colors ${
-                  district === d ? "border-teal bg-teal text-white" : "border-sage-200 bg-white text-ink hover:border-teal"
+                className={`min-h-[44px] rounded-lg border px-5 font-semibold transition-colors ${
+                  district === d ? "border-brand bg-brand text-white" : "border-line bg-white text-ink hover:border-brand"
                 }`}
               >
                 {t("action.districtOption", { district: d })}
@@ -127,17 +127,17 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
         />
         {query.trim().length >= 2 && (
           results.length ? (
-            <ul className="mt-2 overflow-hidden rounded-2xl border border-sage-200">
+            <ul className="mt-2 overflow-hidden rounded-lg border border-line">
               {results.map((tw) => (
-                <li key={tw.id} className="border-b border-sage-200 last:border-b-0">
+                <li key={tw.id} className="border-b border-line last:border-b-0">
                   <button
                     type="button"
                     onClick={() => chooseTown(tw)}
                     lang="en"
-                    className="flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left hover:bg-teal-50"
+                    className="flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left hover:bg-brand-50"
                   >
                     <span className="font-semibold text-ink">{tw.name}</span>
-                    <span className="shrink-0 text-xs text-slate">{county(tw)}</span>
+                    <span className="shrink-0 text-sm text-slate">{county(tw)}</span>
                   </button>
                 </li>
               ))}
@@ -149,8 +149,8 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
       </div>
 
       {/* Manual fallback */}
-      <details open={!!error || match.status === "none"} className="rounded-2xl border border-sage-200 p-4">
-        <summary className="cursor-pointer text-sm font-semibold text-teal">{t("action.manualPick")}</summary>
+      <details open={!!error || match.status === "none"} className="rounded-lg border border-line p-4">
+        <summary className="cursor-pointer text-sm font-semibold text-brand">{t("action.manualPick")}</summary>
         <div className="mt-3">
           <label htmlFor={selectId} className="field-label">{t("action.districtLabel")}</label>
           <select
@@ -183,7 +183,7 @@ export default function DistrictFinder({ zip, district, onDistrict, error, selec
 
 function Result({ children }: { children: React.ReactNode }) {
   return (
-    <p role="status" className="flex items-start gap-2 rounded-2xl bg-sage-50 p-4 font-semibold text-teal-800">
+    <p role="status" className="flex items-start gap-2 rounded-lg bg-brand-50 p-4 font-semibold text-brand-800">
       <CheckIcon className="mt-0.5 h-5 w-5 shrink-0" />
       {children}
     </p>
@@ -196,7 +196,7 @@ function OfficialLink({ label }: { label: string }) {
       href={CAMPAIGN.officialDistrictMapUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-teal underline underline-offset-4 hover:text-teal-800"
+      className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-brand underline underline-offset-4 hover:text-brand-800"
     >
       {label}
       <ExternalIcon className="h-4 w-4" />

@@ -5,82 +5,33 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Primary Trust: 7.5:1 with white
-        teal: {
-          DEFAULT: "#1B5E55",
-          50: "#EEF5F3",
-          100: "#D6E8E3",
-          700: "#174F48",
-          800: "#123F39",
-          900: "#0C2B27",
-        },
-        // Active Action. #D95338 is the brand coral (4.0:1 with white → large text / decorative only).
-        // coral-600 (#C2452B, 5.0:1 with white) is used behind small white button text for WCAG AA.
-        coral: {
-          DEFAULT: "#D95338",
-          50: "#FDF1EE",
-          100: "#F9DCD5",
-          600: "#C2452B",
-          700: "#A93A23",
-        },
-        // Policy Support: 7.1:1 with ink text
-        sage: {
-          DEFAULT: "#87AFA4",
-          50: "#F1F6F4",
-          100: "#DCE9E5",
-          200: "#C3D8D2",
-        },
-        canvas: "#F8FAF9",
-        ink: "#0F1F1C",
-        slate: { DEFAULT: "#4A5D57" },
+        // One soft blue, from pale grounds (50) to the footer (800).
+        brand: { DEFAULT: "#2B62A8", 50: "#E8F0FA", 700: "#234F88", 800: "#1D3F6C" },
+        mist: "#F3F7FC",
+        sand: "#F6F2E9", // label warnings only
+        line: "#D3DEEB",
+        ink: "#1E2731",
+        slate: { DEFAULT: "#55606E" },
+        danger: { DEFAULT: "#9B2C25", 50: "#FAF1F0" },
       },
       fontFamily: {
         sans: [
-          "var(--font-inter)",
-          "Inter",
-          "system-ui",
-          "-apple-system",
-          '"Segoe UI"',
-          "Roboto",
-          // Scripts Inter doesn't cover
+          // Script-specific files first; Latin last because it carries the Arial fallback
+          "var(--font-anek-latin-ext)",
+          "var(--font-anek-devanagari)",
+          "var(--font-anek-latin)",
+          // Chinese comes from the visitor's device
           '"PingFang SC"',
           '"Noto Sans SC"',
           '"Microsoft YaHei"',
-          '"Apple SD Gothic Neo"',
-          '"Noto Sans KR"',
-          '"Malgun Gothic"',
           '"Kohinoor Devanagari"',
-          '"Noto Sans Devanagari"',
           '"Nirmala UI"',
+          "system-ui",
           "sans-serif",
         ],
       },
-      borderRadius: {
-        card: "28px",
-      },
-      boxShadow: {
-        card: "0 1px 2px rgba(15,31,28,0.04), 0 12px 32px -12px rgba(15,31,28,0.18)",
-        lift: "0 24px 48px -20px rgba(27,94,85,0.35)",
-      },
-      keyframes: {
-        marquee: {
-          from: { transform: "translateX(0)" },
-          to: { transform: "translateX(-50%)" },
-        },
-        "fade-up": {
-          from: { opacity: "0", transform: "translateY(8px)" },
-          to: { opacity: "1", transform: "translateY(0)" },
-        },
-        pulseDot: {
-          "0%, 100%": { opacity: "1" },
-          "50%": { opacity: "0.35" },
-        },
-      },
-      animation: {
-        marquee: "marquee 40s linear infinite",
-        "fade-up": "fade-up 0.35s ease-out both",
-        "pulse-dot": "pulseDot 2s ease-in-out infinite",
-      },
+      borderRadius: { sign: "6px" },
+      boxShadow: { menu: "0 8px 24px -8px rgba(30,39,49,0.18)" },
     },
   },
   plugins: [],

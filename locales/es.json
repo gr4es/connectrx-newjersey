@@ -1,55 +1,34 @@
 {
   "meta": {
     "title": "ConnectRX: Etiquetas de medicinas en su idioma",
-    "description": "Apoye ConnectRX. Las farmacias de NJ tendrían que dar etiquetas, advertencias y consejos en su idioma."
+    "description": "Apoye ConnectRX. Las grandes cadenas de farmacias de NJ tendrían que ofrecer gratis etiquetas y advertencias traducidas e intérpretes."
   },
   "nav": {
     "skip": "Ir al contenido",
-    "brandTag": "Etiquetas de medicinas en su idioma",
     "links": {
       "pillars": "La ley",
       "laws": "Otros estados",
       "action": "Actúe",
-      "journey": "Campaña",
+      "journey": "Estado del proyecto",
       "preview": "Ver etiqueta",
       "faq": "Preguntas"
     },
-    "language": "Idioma",
-    "yourLanguage": "Su idioma",
     "chooseLanguage": "Elija un idioma",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "cta": "Firme la petición"
   },
   "hero": {
-    "eyebrow": "Propuesta de ley en Nueva Jersey",
+    "status": "El proyecto de ley se está redactando en Trenton",
     "titleLead": "Etiquetas de medicinas",
     "titleHighlight": "que usted puede leer.",
-    "subtitle": "ConnectRX obligaría a las farmacias de NJ a darle etiquetas, advertencias y consejos en su idioma. Menos errores. Atención más segura.",
-    "ctaPetition": "Firme la petición",
-    "ctaLegislator": "Escriba a sus legisladores",
-    "badges": [
-      {
-        "strong": "7",
-        "text": "idiomas desde el inicio"
-      },
-      {
-        "strong": "2 estados",
-        "text": "ya tienen leyes parecidas"
-      },
-      {
-        "strong": "1 minuto",
-        "text": "para escribir a sus legisladores"
-      }
-    ],
-    "cardTitle": "Su etiqueta, en su idioma",
-    "readIn": "Leer en español",
-    "chooseLanguage": "Elija su idioma"
+    "subtitle": "ConnectRX es una propuesta de ley de Nueva Jersey. Obligaría a las cadenas con 8 o más farmacias en el estado a ofrecer gratis etiquetas y advertencias traducidas, y servicio de intérpretes.",
+    "fact": "Casi 1.2 millones de habitantes de Nueva Jersey hablan poco inglés. Otros cinco estados han adoptado normas parecidas.",
+    "cardTitle": "Su etiqueta, en su idioma"
   },
   "action": {
-    "eyebrow": "Actúe",
-    "title": "Escriba a sus legisladores en un minuto",
-    "subtitle": "Firme la petición, encuentre su distrito y envíe una carta lista.",
+    "title": "Escriba a sus legisladores",
+    "subtitle": "Firme la petición y luego envíe una carta al senador estatal y a los dos asambleístas de su distrito. Puede editarla antes.",
     "steps": [
       "Sus datos",
       "Su distrito",
@@ -74,7 +53,7 @@
     "finding": "Buscando su distrito…",
     "back": "Atrás",
     "matched": "El código {zip} está en el Distrito {district}.",
-    "signed": "¡Gracias por firmar! Ahora busquemos su distrito.",
+    "signed": "Gracias por firmar. Ahora busque su distrito.",
     "pickTown": "El código {zip} abarca más de una ciudad. ¿En cuál vive usted?",
     "noZip": "No encontramos el código {zip}. Busque su ciudad abajo.",
     "townDistrict": "{town} está en el Distrito {district}.",
@@ -105,67 +84,45 @@
     "send": "Enviar carta",
     "sending": "Abriendo correo…",
     "copy": "Copiar carta",
-    "copied": "¡Copiada!",
+    "copied": "Copiada",
     "sendNote": "Se abrirá su correo con la carta lista. Solo usamos sus datos para esta campaña.",
     "successTitle": "¡Gracias, {name}!",
     "successBody": "Su carta está abierta en su correo. Presione enviar y comparta ConnectRX con sus amigos.",
     "startOver": "Escribir otra carta",
     "letter": {
-      "subject": "Solicitud respetuosa de apoyo al proyecto de ley ConnectRX",
+      "subject": "Solicitud de apoyo al proyecto de ley ConnectRX",
       "greeting": "Estimados {senator}, {asm1} y {asm2}:",
       "greetingDistrict": "Estimados Senador y asambleístas del Distrito {district}:",
-      "body": "Espero que se encuentren muy bien. Me llamo {name} y vivo en el Distrito Legislativo {district}. Les agradezco su trabajo por nuestra comunidad.\n\nLes escribo para pedirles respetuosamente su apoyo a ConnectRX, un proyecto de ley que exigiría a las farmacias de Nueva Jersey ofrecer etiquetas de recetas, advertencias y asesoría del farmacéutico en el idioma preferido de cada paciente.\n\nMuchos de nuestros vecinos hablan poco inglés. Cuando una persona no puede leer la etiqueta de su propio medicamento, corre el riesgo de tomar una dosis equivocada. Nueva York y California ya protegen a estos pacientes, y creo que Nueva Jersey puede hacer lo mismo.\n\nLes agradecería mucho que consideraran patrocinar o apoyar este proyecto de ley, y me encantaría conocer su opinión al respecto.\n\nMuchas gracias por su tiempo y consideración.",
+      "body": "Me llamo {name} y vivo en el Distrito Legislativo {district}.\n\nLes escribo para pedirles su apoyo a ConnectRX, un proyecto de ley que se está redactando en la Oficina de Servicios Legislativos. Exigiría a las cadenas con ocho o más farmacias en Nueva Jersey ofrecer gratis etiquetas de medicamentos y advertencias traducidas, así como interpretación, en los idiomas que habla al menos el 1% de la población. Las farmacias independientes no se verían afectadas.\n\nLas investigaciones muestran que casi la mitad de los pacientes de atención primaria entienden mal al menos una instrucción de las etiquetas de recetas comunes, y la barrera del idioma lo hace más difícil. Casi 1.2 millones de habitantes de Nueva Jersey tienen un dominio limitado del inglés. Nueva York, California, Oregón y Nevada ya tienen leyes parecidas, y las normas de Washington entran en vigor en enero de 2027. La Ley de Acceso Lingüístico de Nueva Jersey de 2023 no cubre a las farmacias privadas.\n\nLes agradecería mucho que consideraran patrocinar o copatrocinar este proyecto de ley, y me encantaría conocer su opinión al respecto.\n\nMuchas gracias por su tiempo y consideración.",
       "closing": "Atentamente,",
       "signature": "{name}\n{zip}, Nueva Jersey\n{email}"
     }
   },
   "pillars": {
-    "eyebrow": "La ley",
-    "title": "Qué hace ConnectRX",
-    "subtitle": "Basada en leyes que ya funcionan en Nueva York y California.",
+    "title": "Qué exigiría la ley",
+    "subtitle": "Se basa en la ley SafeRx de Nueva York. Los detalles pueden cambiar mientras se redacta el proyecto.",
     "items": [
       {
         "title": "Etiquetas traducidas",
-        "body": "Instrucciones y advertencias en su idioma, junto al inglés.",
-        "points": [
-          "Instrucciones traducidas",
-          "Advertencias traducidas",
-          "Inglés para los cuidadores"
-        ]
+        "body": "Instrucciones y advertencias en el idioma del paciente, sin costo para el paciente."
       },
       {
-        "title": "Traducciones confiables",
-        "body": "Un solo conjunto de traducciones aprobado por el estado, para todas las farmacias.",
-        "points": [
-          "Revisadas por traductores médicos",
-          "Gratis para las farmacias",
-          "Actualizadas con frecuencia"
-        ]
+        "title": "Un intérprete",
+        "body": "Los pacientes podrían preguntar al farmacéutico sobre dosis y advertencias por medio de un intérprete, también gratis."
       },
       {
-        "title": "Control del estado",
-        "body": "La Junta de Farmacia de NJ hace cumplir las reglas.",
-        "points": [
-          "Normas claras",
-          "Una forma de reportar problemas",
-          "Informes públicos"
-        ]
+        "title": "Idiomas",
+        "body": "Todo idioma que hable al menos el 1% de los habitantes de Nueva Jersey, un umbral tomado de Nueva York. Habría letreros en la farmacia que informen a los pacientes de sus derechos. La Ley de Acceso Lingüístico de Nueva Jersey de 2023 no cubre las farmacias privadas."
       },
       {
-        "title": "Su idioma guardado",
-        "body": "La farmacia guarda su idioma una vez y lo usa siempre.",
-        "points": [
-          "Etiquetas, mensajes y consejos en el mismo idioma",
-          "Funciona con cualquier alfabeto",
-          "Intérpretes para las consultas"
-        ]
+        "title": "Farmacias",
+        "body": "Cadenas con 8 o más farmacias en Nueva Jersey, el mismo límite que usa Nueva York. Las farmacias independientes no se verían afectadas. La Junta de Farmacia de NJ haría cumplir la ley."
       }
     ]
   },
   "laws": {
-    "eyebrow": "Ya funciona en otros lugares",
-    "title": "Leyes que ya funcionan",
-    "subtitle": "Nueva York y California ya protegen a los pacientes. ConnectRX se basa en ambas.",
+    "title": "Qué exigen otros estados",
+    "subtitle": "Cinco estados han adoptado normas como estas. Cuatro están en vigor, y las de Washington empiezan el 22 de enero de 2027.",
     "rows": {
       "passed": "Aprobada",
       "who": "A quién aplica",
@@ -190,29 +147,55 @@
       "languages": "Traducciones del estado en chino, coreano, español, farsi, ruso y vietnamita",
       "extra": "El inglés se queda en la etiqueta. Las farmacias pueden agregar otros idiomas."
     },
-    "source": "Leer la ley",
-    "takeaway": "ConnectRX trae ambas ideas a Nueva Jersey: etiquetas y advertencias traducidas, y consejos en su idioma."
+    "or": {
+      "name": "Oregón",
+      "law": "SB 698",
+      "passed": "2019 (vigente desde 2021)",
+      "who": "Todas las farmacias, salvo para medicinas que administra personal de salud",
+      "what": "Etiquetas en inglés y en el idioma del paciente, si se piden",
+      "languages": "14 idiomas, entre ellos español, chino, árabe, coreano, ruso y vietnamita",
+      "extra": "Las farmacias deben poner un letrero que informe de este derecho."
+    },
+    "nv": {
+      "name": "Nevada",
+      "law": "AB 177",
+      "passed": "2021 (vigente desde julio de 2022)",
+      "who": "Todas las farmacias, excepto las institucionales",
+      "what": "Información de la receta en inglés y en otro idioma, si se pide",
+      "languages": "Los fija la Junta de Farmacia del estado según las tendencias de población",
+      "extra": "Las farmacias deben poner un aviso sobre este derecho y la lista de idiomas que ofrecen."
+    },
+    "wa": {
+      "name": "Washington",
+      "law": "Normas de etiquetas accesibles",
+      "passed": "2025 (en vigor el 22 de enero de 2027)",
+      "who": "Todas las farmacias, y las clínicas y profesionales que entregan medicamentos",
+      "what": "Instrucciones traducidas en el envase e interpretación oral, gratis, si se piden",
+      "languages": "El idioma del paciente",
+      "extra": "Las farmacias deben poner un letrero que informe de este derecho."
+    },
+    "source": "Leer la ley"
   },
   "journey": {
-    "eyebrow": "La campaña",
-    "title": "Cómo ganamos",
-    "subtitle": "Su voz va de esta página al Capitolio en Trenton.",
+    "title": "En qué etapa está el proyecto",
+    "subtitle": "ConnectRX todavía no es ley. Aún tiene que pasar por la Legislatura.",
+    "now": "Estamos aquí",
     "steps": [
       {
-        "title": "Comprometerse",
-        "body": "Firme la petición y díganos su distrito."
+        "title": "Redacción",
+        "body": "La Oficina de Servicios Legislativos (OLS) de Nueva Jersey, la oficina no partidista que redacta los proyectos de ley, trabaja en un borrador."
       },
       {
-        "title": "Movilizar",
-        "body": "Sume a amigos, compañeros y grupos de la comunidad."
+        "title": "Presentación",
+        "body": "Un legislador presenta el proyecto, que recibe un número."
       },
       {
-        "title": "Presionar",
-        "body": "Cartas, llamadas y visitas consiguen apoyo de ambos partidos."
+        "title": "Audiencias y votos",
+        "body": "Los comités revisan el proyecto. Después, tanto el Senado como la Asamblea General tienen que aprobarlo."
       },
       {
-        "title": "Ganar",
-        "body": "Audiencias, votos y la firma del gobernador."
+        "title": "Gobernador",
+        "body": "El gobernador o la gobernadora firma o veta el proyecto."
       }
     ]
   },
@@ -223,12 +206,12 @@
     "disclaimer": "Solo un ejemplo. No es consejo médico. Las etiquetas reales necesitan traducción médica profesional."
   },
   "label": {
+    "dateLabel": "Fecha",
     "patientLabel": "Paciente",
     "rxLabel": "Receta",
     "drug": "Amoxicilina 500 mg cápsulas",
     "qtyLabel": "Cant.",
     "refillsLabel": "Resurtidos",
-    "directionsLabel": "Instrucciones",
     "directions": "Tome 1 cápsula por la boca 3 veces al día por 10 días.",
     "warnings": [
       "Termine toda la medicina, aunque se sienta mejor.",
@@ -238,43 +221,45 @@
     "counseling": "Consejo gratis en su idioma. Pregunte a su farmacéutico."
   },
   "faq": {
-    "eyebrow": "Preguntas",
     "title": "Preguntas comunes",
     "items": [
       {
         "q": "¿Qué es ConnectRX?",
-        "a": "Es una propuesta de ley en Nueva Jersey. Las farmacias tendrían que dar etiquetas, advertencias y consejos en su idioma. Todavía no es ley."
+        "a": "Es una propuesta de ley en Nueva Jersey. Las cadenas con 8 o más farmacias en el estado tendrían que ofrecer gratis etiquetas y advertencias traducidas, y servicio de intérpretes. Todavía no es ley."
+      },
+      {
+        "q": "¿En qué etapa está el proyecto de ley?",
+        "a": "Se está redactando en la Oficina de Servicios Legislativos (OLS). Aún no se ha presentado, así que no tiene número. Los detalles pueden cambiar en el texto final."
       },
       {
         "q": "¿A quién ayuda?",
-        "a": "A quienes tienen dificultades con el inglés, y también a sus familias y cuidadores. Muchos son personas mayores e inmigrantes."
+        "a": "A los casi 1.2 millones de habitantes de Nueva Jersey con dominio limitado del inglés, y a sus familias y cuidadores. Incluso entre los pacientes de atención primaria en general, casi la mitad entiende mal al menos una instrucción de las etiquetas comunes."
       },
       {
-        "q": "¿Qué hacen Nueva York y California?",
-        "a": "Nueva York exige que las grandes cadenas de farmacias den etiquetas traducidas e intérpretes gratis. California exige instrucciones traducidas si el paciente las pide, y el estado ofrece traducciones aprobadas. ConnectRX se basa en ambas."
+        "q": "¿Qué hacen otros estados?",
+        "a": "Nueva York exige que las grandes cadenas de farmacias den etiquetas traducidas e intérpretes gratis. California exige instrucciones traducidas si el paciente las pide, y el estado ofrece traducciones aprobadas. Oregón exige etiquetas en los dos idiomas, si se piden, en 14 idiomas. Nevada exige información traducida si se pide. Washington adoptó en 2025 normas que entran en vigor en enero de 2027."
       },
       {
-        "q": "¿Por qué estos siete idiomas?",
-        "a": "Se hablan mucho en Nueva Jersey. La Junta de Farmacia puede agregar más después."
+        "q": "¿Qué idiomas estarían cubiertos?",
+        "a": "Los que habla al menos el 1% de los habitantes de Nueva Jersey. Según datos recientes del Censo, son el español, el chino, el portugués y el hindi, y por eso este sitio los ofrece. La lista oficial dependería del texto final de la ley."
       },
       {
         "q": "¿Cómo se garantiza que las traducciones sean correctas?",
-        "a": "Traductores médicos redactan y revisan un solo conjunto de traducciones. Las farmacias no tienen que traducir por su cuenta."
+        "a": "Pedimos que la Junta de Farmacia de NJ publique traducciones estándar que las farmacias puedan usar, como hace California."
       },
       {
         "q": "¿Cuánto les cuesta a las farmacias?",
-        "a": "Poco. Usan traducciones gratuitas del estado y el software que ya tienen. La ley fijaría los plazos."
+        "a": "Las farmacias independientes no se verían afectadas. Para las grandes cadenas, el costo debería ser bajo, porque su software ya puede imprimir etiquetas en muchos idiomas."
       },
       {
         "q": "¿De qué otra forma puedo ayudar?",
-        "a": "Firme la petición, envíe una carta, comparta esta página e invite a su grupo a unirse."
+        "a": "Después de firmar y enviar su carta, comparta esta página con amigos, compañeros y grupos de la comunidad. También ayudan las llamadas y visitas a sus legisladores."
       }
     ]
   },
   "footer": {
-    "tagline": "Una campaña comunitaria por etiquetas de medicinas en todos los idiomas.",
+    "tagline": "Una campaña comunitaria por etiquetas de medicinas que la gente pueda leer.",
     "contact": "Contáctenos",
-    "follow": "Síganos",
     "translationNote": "Las traducciones deben ser revisadas por traductores calificados.",
     "legal": "ConnectRX es una campaña comunitaria independiente a favor de una propuesta de ley de Nueva Jersey que todavía no es ley. Este sitio no da consejo médico ni legal."
   }

@@ -1,17 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
 import { cookies, headers } from "next/headers";
 import "./globals.css";
+import { fontVariables } from "@/lib/fonts";
 import { LocaleProvider } from "@/lib/i18n";
-import { LanguageRotationProvider } from "@/lib/rotation";
 import { DEFAULT_LOCALE, LOCALE_COOKIE, LOCALE_META, isLocale, matchLocale, type Locale } from "@/lib/locales";
 import en from "@/locales/en.json";
-
-const inter = Inter({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  display: "swap",
-  variable: "--font-inter",
-});
 
 export const metadata: Metadata = {
   title: en.meta.title,
@@ -20,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1B5E55",
+  themeColor: "#2B62A8",
   width: "device-width",
   initialScale: 1,
 };
@@ -36,10 +29,10 @@ async function resolveInitialLocale(): Promise<Locale> {
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const locale = await resolveInitialLocale();
   return (
-    <html lang={LOCALE_META[locale].htmlLang} className={`${inter.variable} scroll-smooth`}>
-      <body className="bg-canvas font-sans text-ink antialiased">
+    <html lang={LOCALE_META[locale].htmlLang} className={`${fontVariables} scroll-smooth`}>
+      <body className="bg-white font-sans text-ink antialiased">
         <LocaleProvider initialLocale={locale}>
-          <LanguageRotationProvider>{children}</LanguageRotationProvider>
+          {children}
         </LocaleProvider>
       </body>
     </html>

@@ -9,7 +9,6 @@ import SectionHeading from "@/components/SectionHeading";
 import DistrictFinder from "@/components/DistrictFinder";
 import {
   AlertIcon,
-  ArrowRightIcon,
   CapitolIcon,
   CheckIcon,
   CopyIcon,
@@ -184,48 +183,36 @@ export default function ActionCenter() {
   const visibleStep = Math.min(step, 3);
 
   return (
-    <section id="action" aria-labelledby="action-title" className="section bg-teal text-white">
-      <div className="container-page grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+    <section id="action" aria-labelledby="action-title" className="section bg-white">
+      <div className="container-page split">
         <div>
-          <SectionHeading
-            id="action-title"
-            eyebrow={t("action.eyebrow")}
-            title={t("action.title")}
-            subtitle={t("action.subtitle")}
-            invert
-          />
-          <ol className="mt-10 space-y-4" aria-label={t("action.stepLabel", { current: visibleStep, total: 3 })}>
+          <SectionHeading id="action-title" title={t("action.title")} subtitle={t("action.subtitle")} />
+          <ol className="mt-6 flex flex-wrap gap-x-6 gap-y-1.5 lg:flex-col" aria-label={t("action.stepLabel", { current: visibleStep, total: 3 })}>
             {stepTitles.map((title, i) => {
               const n = i + 1;
-              const done = step > n;
+              const done = step > n || step === 4;
               const current = visibleStep === n && step !== 4;
               return (
-                <li key={title} className="flex items-center gap-4" aria-current={current ? "step" : undefined}>
-                  <span
-                    className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 text-base font-semibold ${
-                      done || step === 4
-                        ? "border-sage bg-sage text-ink"
-                        : current
-                          ? "border-white bg-white text-teal"
-                          : "border-white/40 text-white/80"
-                    }`}
-                  >
-                    {done || step === 4 ? <CheckIcon className="h-5 w-5" /> : n}
+                <li key={title} className="flex items-center gap-2" aria-current={current ? "step" : undefined}>
+                  <span className={current ? "font-semibold" : "text-slate"}>
+                    {n}. {title}
                   </span>
-                  <span className={`text-lg font-semibold ${current ? "text-white" : "text-sage-100"}`}>{title}</span>
+                  {done && <CheckIcon className="h-4 w-4 text-brand" />}
                 </li>
               );
             })}
           </ol>
         </div>
 
-        <div className="card p-6 text-ink sm:p-8">
-          <p className="text-sm font-semibold text-slate" aria-hidden={step === 4}>
-            {step < 4 && t("action.stepLabel", { current: visibleStep, total: 3 })}
-          </p>
+        <div className="max-w-3xl rounded-sign border border-line bg-mist p-5 sm:p-8">
+          {step < 4 && (
+            <p className="text-base font-medium text-slate">
+              {t("action.stepLabel", { current: visibleStep, total: 3 })}
+            </p>
+          )}
 
           {errors.form && (
-            <p role="alert" className="field-error mb-4 rounded-2xl bg-coral-50 p-3">
+            <p role="alert" className="field-error mb-4 rounded-lg bg-danger-50 p-3">
               <AlertIcon className="h-5 w-5 shrink-0" />
               {errors.form}
             </p>
@@ -233,8 +220,8 @@ export default function ActionCenter() {
 
           {/* STEP 1: supporter details */}
           {step === 1 && (
-            <form noValidate onSubmit={submitDetails} className="animate-fade-up">
-              <h3 ref={headingRef} tabIndex={-1} className="mt-1 text-2xl font-semibold focus:outline-none">
+            <form noValidate onSubmit={submitDetails}>
+              <h3 ref={headingRef} tabIndex={-1} className="h3 mt-1 focus:outline-none">
                 {stepTitles[0]}
               </h3>
               <div className="mt-6 grid gap-5 sm:grid-cols-2">
@@ -290,21 +277,20 @@ export default function ActionCenter() {
                   type="checkbox"
                   checked={details.optIn}
                   onChange={(e) => update("optIn", e.target.checked)}
-                  className="mt-0.5 h-5 w-5 shrink-0 rounded accent-teal"
+                  className="mt-0.5 h-5 w-5 shrink-0 rounded accent-brand"
                 />
                 {t("action.fields.updates")}
               </label>
-              <button type="submit" disabled={busy} className="btn-primary mt-6 w-full text-lg">
+              <button type="submit" disabled={busy} className="btn-primary mt-6 w-full sm:w-auto">
                 {busy ? t("action.finding") : t("action.findDistrict")}
-                {!busy && <ArrowRightIcon className="h-5 w-5" />}
               </button>
             </form>
           )}
 
           {/* STEP 2: district confirmation */}
           {step === 2 && (
-            <form noValidate onSubmit={confirmDistrict} className="animate-fade-up">
-              <h3 ref={headingRef} tabIndex={-1} className="mt-1 text-2xl font-semibold focus:outline-none">
+            <form noValidate onSubmit={confirmDistrict}>
+              <h3 ref={headingRef} tabIndex={-1} className="h3 mt-1 focus:outline-none">
                 {stepTitles[1]}
               </h3>
               <DistrictFinder
@@ -321,8 +307,8 @@ export default function ActionCenter() {
               />
 
               {district !== "" && (
-                <div className="mt-6 rounded-2xl border-2 border-sage-200 p-4">
-                  <p className="text-sm font-semibold text-slate">{t("action.recipientsTitle", { district })}</p>
+                <div className="mt-6 rounded-lg border border-line p-4">
+                  <p className="text-base font-semibold text-slate">{t("action.recipientsTitle", { district })}</p>
                   {(() => {
                     const legs = legislatorsFor(district);
                     if (!legs) return null;
@@ -334,10 +320,10 @@ export default function ActionCenter() {
                       <ul className="mt-3 space-y-3">
                         {people.map(({ icon: Icon, label, email }) => (
                           <li key={email} className="flex items-start gap-3">
-                            <Icon className="mt-0.5 h-5 w-5 shrink-0 text-teal" />
+                            <Icon className="mt-0.5 h-5 w-5 shrink-0 text-brand" />
                             <span className="min-w-0">
                               <span className="block font-semibold text-ink">{label}</span>
-                              <span lang="en" className="block truncate text-xs text-slate">{email}</span>
+                              <span lang="en" className="block truncate text-sm text-slate">{email}</span>
                             </span>
                           </li>
                         ))}
@@ -353,7 +339,6 @@ export default function ActionCenter() {
                 </button>
                 <button type="submit" className="btn-primary">
                   {t("action.continue")}
-                  <ArrowRightIcon className="h-5 w-5" />
                 </button>
               </div>
             </form>
@@ -361,8 +346,8 @@ export default function ActionCenter() {
 
           {/* STEP 3: letter review & dispatch */}
           {step === 3 && (
-            <form onSubmit={sendLetter} className="animate-fade-up">
-              <h3 ref={headingRef} tabIndex={-1} className="mt-1 text-2xl font-semibold focus:outline-none">
+            <form onSubmit={sendLetter}>
+              <h3 ref={headingRef} tabIndex={-1} className="h3 mt-1 focus:outline-none">
                 {t("action.letterTitle")}
               </h3>
 
@@ -373,8 +358,8 @@ export default function ActionCenter() {
                     {(["en", "mine"] as const).map((opt) => (
                       <label
                         key={opt}
-                        className={`flex cursor-pointer items-center gap-3 rounded-2xl border-2 p-3 text-sm font-semibold ${
-                          letterLang === opt ? "border-teal bg-teal-50" : "border-sage-200"
+                        className={`flex cursor-pointer items-center gap-3 rounded-lg border p-3 text-sm font-semibold ${
+                          letterLang === opt ? "border-brand bg-brand-50" : "border-line"
                         }`}
                       >
                         <input
@@ -385,7 +370,7 @@ export default function ActionCenter() {
                             setEdited(false);
                             setLetterLang(opt);
                           }}
-                          className="h-5 w-5 shrink-0 accent-teal"
+                          className="h-5 w-5 shrink-0 accent-brand"
                         />
                         {opt === "en" ? t("action.letterInEnglish") : t("action.letterInMine")}
                       </label>
@@ -424,7 +409,7 @@ export default function ActionCenter() {
               <p className="mt-3 text-sm text-slate">{t("action.sendNote")}</p>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-                <button type="submit" disabled={busy || !body.trim()} className="btn-primary sm:flex-1">
+                <button type="submit" disabled={busy || !body.trim()} className="btn-primary">
                   <MailIcon className="h-5 w-5" />
                   {busy ? t("action.sending") : t("action.send")}
                 </button>
@@ -441,15 +426,12 @@ export default function ActionCenter() {
 
           {/* STEP 4: success */}
           {step === 4 && (
-            <div className="animate-fade-up py-6 text-center">
-              <span className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-sage text-ink">
-                <CheckIcon className="h-8 w-8" />
-              </span>
-              <h3 ref={headingRef} tabIndex={-1} className="mt-5 text-2xl font-semibold focus:outline-none">
+            <div className="">
+              <h3 ref={headingRef} tabIndex={-1} className="h3 focus:outline-none">
                 {t("action.successTitle", { name: details.name.trim().split(/\s+/)[0] })}
               </h3>
-              <p className="mx-auto mt-3 max-w-md text-slate">{t("action.successBody")}</p>
-              <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
+              <p className="mt-2 max-w-md text-slate">{t("action.successBody")}</p>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <button type="button" onClick={copyLetter} className="btn-secondary">
                   <CopyIcon className="h-5 w-5" />
                   <span aria-live="polite">{copied ? t("action.copied") : t("action.copy")}</span>
