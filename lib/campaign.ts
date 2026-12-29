@@ -13,12 +13,12 @@ export const CAMPAIGN = {
    * from your CRM before launch: do not publish invented numbers.
    */
   baselineImpact: {
-    signatures: 1250,
-    letters: 480,
+    signatures: 0,
+    letters: 0,
   },
   languagesSupported: 5,
   /** Number of coalition partners; keep in sync with real, confirmed partners. */
-  coalitionPartners: 12,
+  coalitionPartners: 0,
 
   contactEmail: "hello@example.org",
   social: {
