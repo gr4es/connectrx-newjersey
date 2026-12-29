@@ -3,6 +3,7 @@ import { cookies, headers } from "next/headers";
 import "./globals.css";
 import { fontVariables } from "@/lib/fonts";
 import { LocaleProvider } from "@/lib/i18n";
+import { LanguageRotationProvider } from "@/lib/rotation";
 import { DEFAULT_LOCALE, LOCALE_COOKIE, LOCALE_META, isLocale, matchLocale, type Locale } from "@/lib/locales";
 import en from "@/locales/en.json";
 
@@ -32,7 +33,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang={LOCALE_META[locale].htmlLang} className={`${fontVariables} scroll-smooth`}>
       <body className="bg-white font-sans text-ink antialiased">
         <LocaleProvider initialLocale={locale}>
-          {children}
+          <LanguageRotationProvider>{children}</LanguageRotationProvider>
         </LocaleProvider>
       </body>
     </html>

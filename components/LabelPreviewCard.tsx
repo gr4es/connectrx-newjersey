@@ -5,7 +5,7 @@ import { useI18n } from "@/lib/i18n";
 import { LOCALES, LOCALE_META, type Locale } from "@/lib/locales";
 import RxLabel from "@/components/RxLabel";
 
-/** The hero: a sample prescription label you can switch between every site language. */
+/** Hero card: a sample prescription label you can switch between every site language. */
 export default function LabelPreviewCard() {
   const { t, locale: siteLocale } = useI18n();
   // Start on a translation even for English visitors, so the point is obvious at a glance.
@@ -31,13 +31,13 @@ export default function LabelPreviewCard() {
   };
 
   return (
-    <div id="preview" className="mt-10 scroll-mt-8 overflow-hidden rounded-sign border border-brand/40 bg-white sm:mt-14">
-      <h2 id="preview-title" className="sr-only">{t("hero.cardTitle")}</h2>
+    <div id="preview" className="card mx-auto mt-14 max-w-5xl scroll-mt-4 overflow-hidden">
+      <h2 id="preview-title" className="h3 px-5 pt-6 text-center text-brand-800 sm:text-2xl">{t("hero.cardTitle")}</h2>
       <div
         role="tablist"
         aria-label={t("preview.tablistLabel")}
         aria-orientation="horizontal"
-        className="flex flex-wrap bg-brand sm:px-3"
+        className="mx-auto mb-1 mt-4 flex w-fit max-w-full flex-wrap justify-center gap-1 px-4"
       >
         {LOCALES.map((code, i) => {
           const meta = LOCALE_META[code];
@@ -58,8 +58,8 @@ export default function LabelPreviewCard() {
               onKeyDown={(e) => onKeyDown(e, i)}
               lang={meta.htmlLang}
               title={meta.englishName}
-              className={`min-h-[48px] flex-1 whitespace-nowrap px-2 sm:flex-none sm:px-5 text-[0.9375rem] font-medium transition-colors focus-visible:!-outline-offset-4 ${
-                isSelected ? "bg-white font-semibold text-brand-800" : "text-white hover:bg-brand-700 focus-visible:!outline-white"
+              className={`min-h-[44px] whitespace-nowrap rounded-full px-4 text-[0.9375rem] font-medium transition-colors ${
+                isSelected ? "bg-brand text-white" : "text-slate hover:bg-brand-50 hover:text-brand-800"
               }`}
             >
               {meta.nativeName}
@@ -69,7 +69,7 @@ export default function LabelPreviewCard() {
       </div>
 
       <div id="preview-panel" role="tabpanel" aria-labelledby={`preview-tab-${selected}`} tabIndex={0} className="focus-visible:!-outline-offset-4">
-        <div key={selected}>
+        <div key={selected} className="animate-fade-up">
           <RxLabel locale={selected} bilingual={bilingual} />
         </div>
       </div>

@@ -15,13 +15,13 @@ export default function FAQ() {
       <div className="container-page split">
         <SectionHeading id="faq-title" title={t("faq.title")} />
 
-        <div className="border-b border-line">
+        <div className="space-y-3">
           {dict.faq.items.map((item, i) => {
             const isOpen = open === i;
             const buttonId = `${uid}-q-${i}`;
             const panelId = `${uid}-a-${i}`;
             return (
-              <div key={i} className="border-t border-line">
+              <div key={i} className={`rounded-card border transition-colors ${isOpen ? "border-brand-200 bg-mist" : "border-line bg-white"}`}>
                 <h3>
                   <button
                     id={buttonId}
@@ -29,13 +29,15 @@ export default function FAQ() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpen(isOpen ? null : i)}
-                    className="flex w-full items-center justify-between gap-4 py-4 text-left text-lg font-medium leading-snug hover:text-brand"
+                    className="flex w-full items-center justify-between gap-4 rounded-card px-5 py-4 text-left sm:px-6 text-lg font-medium leading-snug hover:text-brand"
                   >
                     <span>{item.q}</span>
-                    <PlusIcon className={`h-5 w-5 shrink-0 text-slate transition-transform duration-200 ${isOpen ? "rotate-45" : ""}`} />
+                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-transform duration-200 ${isOpen ? "rotate-45 bg-brand text-white" : "bg-brand-50 text-brand"}`}>
+                      <PlusIcon className="h-5 w-5" />
+                    </span>
                   </button>
                 </h3>
-                <div id={panelId} role="region" aria-labelledby={buttonId} hidden={!isOpen} className="pb-6 pr-10 text-slate">
+                <div id={panelId} role="region" aria-labelledby={buttonId} hidden={!isOpen} className="px-5 pb-6 text-slate sm:px-6">
                   <p className="max-w-[65ch]">{item.a}</p>
                 </div>
               </div>

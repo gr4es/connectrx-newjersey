@@ -16,15 +16,33 @@
     "chooseLanguage": "Elija un idioma",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
-    "cta": "Firme la petición"
+    "cta": "Firme la petición",
+    "language": "Idioma",
+    "yourLanguage": "Su idioma"
   },
   "hero": {
     "status": "El proyecto de ley se está redactando en Trenton",
     "titleLead": "Etiquetas de medicinas",
     "titleHighlight": "que usted puede leer.",
     "subtitle": "ConnectRX es una propuesta de ley de Nueva Jersey. Obligaría a las cadenas con 8 o más farmacias en el estado a ofrecer gratis etiquetas y advertencias traducidas, y servicio de intérpretes.",
-    "fact": "Casi 1.2 millones de habitantes de Nueva Jersey hablan poco inglés. Otros cinco estados han adoptado normas parecidas.",
-    "cardTitle": "Su etiqueta, en su idioma"
+    "cardTitle": "Su etiqueta, en su idioma",
+    "badges": [
+      {
+        "strong": "1.2 millones",
+        "text": "de habitantes de NJ hablan poco inglés"
+      },
+      {
+        "strong": "5 estados",
+        "text": "han adoptado normas parecidas"
+      },
+      {
+        "strong": "1 minuto",
+        "text": "para escribir a sus legisladores"
+      }
+    ],
+    "ctaLegislator": "Escriba a sus legisladores",
+    "readIn": "Leer en español",
+    "chooseLanguage": "Elija su idioma"
   },
   "action": {
     "title": "Escriba a sus legisladores",

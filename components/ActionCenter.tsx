@@ -204,7 +204,7 @@ export default function ActionCenter() {
           </ol>
         </div>
 
-        <div className="max-w-3xl rounded-sign border border-line bg-mist p-5 sm:p-8">
+        <div className="card max-w-3xl p-5 sm:p-8">
           {step < 4 && (
             <p className="text-base font-medium text-slate">
               {t("action.stepLabel", { current: visibleStep, total: 3 })}
@@ -212,7 +212,7 @@ export default function ActionCenter() {
           )}
 
           {errors.form && (
-            <p role="alert" className="field-error mb-4 rounded-lg bg-danger-50 p-3">
+            <p role="alert" className="field-error mb-4 rounded-2xl bg-danger-50 p-3">
               <AlertIcon className="h-5 w-5 shrink-0" />
               {errors.form}
             </p>
@@ -307,7 +307,7 @@ export default function ActionCenter() {
               />
 
               {district !== "" && (
-                <div className="mt-6 rounded-lg border border-line p-4">
+                <div className="mt-6 rounded-2xl border border-line p-4">
                   <p className="text-base font-semibold text-slate">{t("action.recipientsTitle", { district })}</p>
                   {(() => {
                     const legs = legislatorsFor(district);
@@ -358,7 +358,7 @@ export default function ActionCenter() {
                     {(["en", "mine"] as const).map((opt) => (
                       <label
                         key={opt}
-                        className={`flex cursor-pointer items-center gap-3 rounded-lg border p-3 text-sm font-semibold ${
+                        className={`flex cursor-pointer items-center gap-3 rounded-2xl border p-3 text-sm font-semibold ${
                           letterLang === opt ? "border-brand bg-brand-50" : "border-line"
                         }`}
                       >

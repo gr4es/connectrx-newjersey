@@ -16,15 +16,33 @@
     "chooseLanguage": "Choose a language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "cta": "Sign the petition"
+    "cta": "Sign the petition",
+    "language": "Language",
+    "yourLanguage": "Your language"
   },
   "hero": {
     "status": "Bill now being drafted in Trenton",
     "titleLead": "Medicine labels",
     "titleHighlight": "you can read.",
     "subtitle": "ConnectRX is a proposed New Jersey bill. It would require pharmacy chains with 8 or more locations in the state to offer free translated labels, warnings, and interpretation.",
-    "fact": "Nearly 1.2 million New Jersey residents have limited English. Five other states have adopted similar rules.",
-    "cardTitle": "Your label, your language"
+    "cardTitle": "Your label, your language",
+    "badges": [
+      {
+        "strong": "1.2 million",
+        "text": "New Jerseyans have limited English"
+      },
+      {
+        "strong": "5 states",
+        "text": "have adopted similar rules"
+      },
+      {
+        "strong": "1 minute",
+        "text": "to email your legislators"
+      }
+    ],
+    "ctaLegislator": "Email your legislators",
+    "readIn": "Read in English",
+    "chooseLanguage": "Choose your language"
   },
   "action": {
     "title": "Write to your legislators",

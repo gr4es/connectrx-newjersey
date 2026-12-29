@@ -16,15 +16,33 @@
     "chooseLanguage": "选择语言",
     "openMenu": "打开菜单",
     "closeMenu": "关闭菜单",
-    "cta": "签署请愿书"
+    "cta": "签署请愿书",
+    "language": "语言",
+    "yourLanguage": "您的语言"
   },
   "hero": {
     "status": "法案正在特伦顿起草",
     "titleLead": "看得懂的",
     "titleHighlight": "药品标签。",
     "subtitle": "ConnectRX 是新泽西州的一项拟议法案，将要求在本州拥有 8 家及以上门店的连锁药房免费提供翻译后的标签、警示信息和口译服务。",
-    "fact": "新泽西州有近 120 万居民英语能力有限。另有五个州已通过类似规定。",
-    "cardTitle": "您的标签，您的语言"
+    "cardTitle": "您的标签，您的语言",
+    "badges": [
+      {
+        "strong": "120 万",
+        "text": "新泽西州居民英语能力有限"
+      },
+      {
+        "strong": "5 个州",
+        "text": "已通过类似规定"
+      },
+      {
+        "strong": "1 分钟",
+        "text": "即可联系议员"
+      }
+    ],
+    "ctaLegislator": "给议员发邮件",
+    "readIn": "切换为中文",
+    "chooseLanguage": "选择您的语言"
   },
   "action": {
     "title": "给您的议员写信",

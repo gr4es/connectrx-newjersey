@@ -16,15 +16,33 @@
     "chooseLanguage": "Escolha um idioma",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu",
-    "cta": "Assine a petição"
+    "cta": "Assine a petição",
+    "language": "Idioma",
+    "yourLanguage": "Seu idioma"
   },
   "hero": {
     "status": "Projeto de lei em redação em Trenton",
     "titleLead": "Rótulos de remédios",
     "titleHighlight": "que você entende.",
     "subtitle": "O ConnectRX é uma proposta de lei de Nova Jersey. Ele obrigaria as redes com 8 ou mais farmácias no estado a oferecer de graça rótulos e avisos traduzidos, além de intérpretes.",
-    "fact": "Quase 1,2 milhão de moradores de Nova Jersey têm domínio limitado do inglês. Outros cinco estados adotaram regras parecidas.",
-    "cardTitle": "Seu rótulo, no seu idioma"
+    "cardTitle": "Seu rótulo, no seu idioma",
+    "badges": [
+      {
+        "strong": "1,2 milhão",
+        "text": "de moradores de NJ falam pouco inglês"
+      },
+      {
+        "strong": "5 estados",
+        "text": "já adotaram regras parecidas"
+      },
+      {
+        "strong": "1 minuto",
+        "text": "para escrever aos legisladores"
+      }
+    ],
+    "ctaLegislator": "Escreva aos seus legisladores",
+    "readIn": "Ler em português",
+    "chooseLanguage": "Escolha seu idioma"
   },
   "action": {
     "title": "Escreva aos seus legisladores",

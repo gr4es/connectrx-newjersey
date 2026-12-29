@@ -30,8 +30,9 @@ app/
     impact/route.ts     GET: running totals (for your own tracking; not shown on the page)
 components/
   Header.tsx            Sticky nav, mobile menu, CTA
-  LanguageBar.tsx       Every site language by name, above the header
-  Hero.tsx              Headline, bill summary, petition button, sample label
+  LanguageSwitcher.tsx  Accessible listbox; button text cycles "Your language" in all 5 languages
+  RotatingTitle.tsx     Hero headline that cycles through all 5 languages (static for reduced motion)
+  Hero.tsx              Bill status pill, rotating headline, CTAs, three key facts, label card
   LabelPreviewCard.tsx  Sample label opened flat: chosen language beside the English
   ActionCenter.tsx      3-step widget: details → district → editable letter → mailto dispatch
   DistrictFinder.tsx    Step 2: district from ZIP, "which town?" picker, town search, manual fallback
@@ -42,7 +43,9 @@ components/
   FAQ.tsx               Accessible accordion
   Footer.tsx, SectionHeading.tsx, SkipLink.tsx, icons.tsx
 lib/
-  fonts.ts              Self-hosted Anek font (files and license in app/fonts/)
+  fonts.ts              Inter, plus self-hosted Anek for Hindi (file and license in app/fonts/)
+  useRotation.ts        Timed rotation hook (pauses on hover/focus, hidden tabs, reduced motion)
+  rotation.tsx          Shared language clock so the hero title and language button always match
   locales.ts            Locale registry and metadata (native names, BCP 47 tags)
   i18n.tsx              LocaleProvider, useI18n(), t("dot.path", {vars})
   campaign.ts           Campaign config (URLs, baseline numbers, demo flag)
@@ -64,7 +67,7 @@ scripts/build-legislators.mjs
 - `locales/en.json` is the source of truth. Its TypeScript type (`Dictionary`) types every lookup.
 - `npm run check:locales` (also run by `npm run build`) fails if any locale is missing a key, has an extra key, has a different array length, or changes a `{placeholder}`.
 - The chosen language is saved in a `saferx-locale` cookie, so the server renders the right language and `<html lang>` on the next visit, with no flash or hydration mismatch. `?lang=es` links also work.
-- Every language name in the language bar and preview tabs carries its own `lang` attribute so screen readers pronounce it correctly.
+- Every language name in the switcher and preview tabs carries its own `lang` attribute so screen readers pronounce it correctly.
 - **Translations were machine-drafted and need review by qualified translators before launch.** This is especially important for the medical label text under `label.*`.
 
 ## Before launch checklist
@@ -79,9 +82,9 @@ scripts/build-legislators.mjs
 
 | Pair | Contrast | Use |
 |---|---|---|
-| White on Blue `#2B62A8` | 6.1:1 | Buttons, label tabs, current bill step |
-| Blue on Pale blue `#E8F0FA` | 5.4:1 | Headline, links in the hero |
-| Pale blue on Deep blue `#1D3F6C` | 9.2:1 | Language bar, footer |
+| White on Blue `#2B62A8` | 6.1:1 | Buttons, selected tab, current bill step |
+| Blue on Pale blue `#E8F0FA` | 5.4:1 | Links and icons |
+| Pale blue on Deep blue `#1D3F6C` | 9.2:1 | Footer |
 | Ink `#1E2731` on Pale blue | 13.2:1 | Body copy |
 | Slate `#55606E` on Pale blue | 5.6:1 | Secondary text |
 | Slate on Sand `#F6F2E9` | 5.7:1 | English lines in label warnings |

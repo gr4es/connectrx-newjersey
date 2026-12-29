@@ -43,7 +43,7 @@ const STATES = [
 ] as const;
 
 const COLUMNS = ["who", "what", "languages"] as const;
-const GRID = "lg:grid lg:grid-cols-[15rem_1fr_1.35fr_1.35fr] lg:gap-x-8";
+const GRID = "lg:grid lg:grid-cols-[17rem_1fr_1.35fr_1.35fr] lg:gap-x-6";
 
 export default function StateLaws() {
   const { t, dict } = useI18n();
@@ -54,8 +54,8 @@ export default function StateLaws() {
         <SectionHeading id="laws-title" title={t("laws.title")} subtitle={t("laws.subtitle")} />
 
         {/* One row per state. Phones repeat the column names inside each state instead. */}
-        <div className="mt-8">
-          <div aria-hidden="true" className={`hidden border-b border-brand pb-2 text-sm text-slate ${GRID}`}>
+        <div className="card mt-10 px-5 sm:px-8">
+          <div aria-hidden="true" className={`hidden border-b border-brand-200 pb-3 pt-6 text-sm text-slate ${GRID}`}>
             <span />
             {COLUMNS.map((col) => (
               <span key={col}>{t(`laws.rows.${col}`)}</span>

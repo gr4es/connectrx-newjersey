@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 /*
- * Quiet, document-like system: white page, thin rules, one soft blue, and
- * one type family (Anek) for Latin and Devanagari at medium weights.
+ * Friendly and calm: soft blue, round buttons, soft cards, Inter with
+ * Anek for Hindi. The hero title cycles through every site language.
  */
 
 @layer base {
@@ -15,8 +15,8 @@
   }
 
   body {
-    font-size: 1.0625rem;
-    line-height: 1.6;
+    font-size: 1rem;
+    line-height: 1.65;
     accent-color: #2B62A8;
     caret-color: #2B62A8;
   }
@@ -65,32 +65,34 @@
   /* Heading in a narrow left column, content on the right, on every section */
   .split { @apply grid gap-8 lg:grid-cols-[17rem_1fr] lg:gap-16; }
 
-  .h1 {
-    font-size: clamp(2.375rem, 1.7rem + 2.6vw, 3.5rem);
-    @apply font-semibold leading-[1.08] tracking-[-0.02em];
-  }
+  .h1 { @apply text-[2.75rem] font-semibold leading-[1.06] tracking-[-0.032em] text-brand-800 sm:text-6xl lg:text-7xl; }
   .h2 {
     @apply text-brand-800;
     font-size: clamp(1.625rem, 1.4rem + 0.9vw, 2.125rem);
     @apply font-semibold leading-[1.15] tracking-[-0.015em];
   }
   .h3 { @apply text-xl font-semibold leading-snug; }
-  .h1:lang(zh-Hans), .h2:lang(zh-Hans), .h3:lang(zh-Hans) { line-height: 1.2; letter-spacing: 0; }
-  .h1:lang(hi), .h2:lang(hi), .h3:lang(hi) { line-height: 1.25; letter-spacing: 0; }
+  .h2:lang(zh-Hans), .h3:lang(zh-Hans) { line-height: 1.2; letter-spacing: 0; }
+  .h2:lang(hi), .h3:lang(hi) { line-height: 1.25; letter-spacing: 0; }
+  /* The rotating title mixes scripts, so each language sets its own spacing */
+  .h1 [lang="hi"] { line-height: 1.2; letter-spacing: 0; }
+  .h1 [lang="zh-Hans"] { line-height: 1.15; letter-spacing: 0; }
 
   .lede { @apply max-w-[60ch] text-lg leading-relaxed text-slate; }
 
   .btn {
-    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sign px-5 py-2.5 text-base font-semibold leading-tight transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-full px-7 py-3 text-base font-semibold leading-tight transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-60;
   }
   .btn-primary { @apply btn bg-brand text-white hover:bg-brand-700; }
-  .btn-secondary { @apply btn border border-line bg-white text-ink hover:border-slate; }
+  .btn-secondary { @apply btn border border-brand-200 bg-white text-brand-800 hover:border-brand; }
   .btn-ghost { @apply btn text-brand hover:bg-brand-50; }
   .text-link { @apply font-medium text-brand underline decoration-brand/40 hover:decoration-brand; }
 
+  .card { @apply rounded-card border border-line bg-white shadow-card; }
+
   .field-label { @apply mb-1.5 block text-base font-medium text-ink; }
   .field-input {
-    @apply block min-h-[48px] w-full rounded-sign border border-[#8A95A3] bg-white px-3.5 py-2.5 text-base leading-normal text-ink placeholder:text-slate focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25 aria-[invalid=true]:border-danger;
+    @apply block min-h-[48px] w-full rounded-2xl border border-[#8A95A3] bg-white px-4 py-2.5 text-base leading-normal text-ink placeholder:text-slate focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25 aria-[invalid=true]:border-danger;
   }
   .field-error { @apply mt-1.5 flex items-start gap-1.5 text-base font-semibold text-danger; }
 }
